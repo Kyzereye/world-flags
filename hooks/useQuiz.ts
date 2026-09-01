@@ -221,6 +221,5 @@ export function useQuiz() {
     tickTimer,
     reset,
     playAgain,
-    lastSettings,
   };
 }

@@ -63,10 +63,7 @@ export default function ResultsScreen() {
         <Text style={styles.breakdownTitle}>Breakdown</Text>
         {state.questions.map((q, i) => {
           const correct = state.answers[i];
-          const label =
-            q.mode === "flag-country" || q.mode === "flag-capital"
-              ? q.correct.name
-              : q.correct.name;
+          const label = q.correct.name;
           return (
             <View
               key={q.id}
